@@ -61,10 +61,10 @@ All the input tables are in the public, read-only Google BigQuery dataset `carto
 
 | Table | Description |
 |---|---|
-| `cartobq.docs.placepulse_embeddings_la` | PlacePulse embeddings for the area of interest |
+| `carto-public-resources.docs.placepulse_embeddings_la` | PlacePulse embeddings for the area of interest |
 | `cartobq.docs.erewhon_la_stores` | The 13 Erewhon stores in Los Angeles (points) |
 | `cartobq.docs.erewhon_visits_by_h3z7_la` | Visits from each origin H3 cell (resolution 7) to each store, from Advan |
-| `cartobq.docs.erewhon_new_stores` | The two candidate store locations (Costa Mesa and Thousand Oaks) |
+| `carto-public-resources.docs.erewhon_new_stores` | The two candidate store locations (Costa Mesa and Thousand Oaks) |
 
 
 ## The `materials` folder

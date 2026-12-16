@@ -37,7 +37,7 @@ AS (
 CALL `carto-un`.carto.CREATE_ISOLINES(
   '$api_endpoint',
   '$lds_token',
-  'cartobq.docs.madrid_bike_parkings',
+  'carto-public-resources.docs.madrid_bike_parkings',
   '$project.$dataset.madrid_bike_parkings_5min',
   'geom',
   'walk', 5 * 60, 'time',
@@ -47,7 +47,7 @@ CALL `carto-un`.carto.CREATE_ISOLINES(
 CALL `carto-un`.carto.CREATE_ISOLINES(
   '$api_endpoint',
   '$lds_token',
-  'cartobq.docs.madrid_bike_parkings',
+  'carto-public-resources.docs.madrid_bike_parkings',
   '$project.$dataset.madrid_bike_parkings_10min',
   'geom',
   'walk', 10 * 60, 'time',
@@ -78,7 +78,7 @@ CALL `carto-un`.carto.ENRICH_GRID(
   ''',
   'h3',
   -- Input query and name of the geometry column
-  'SELECT id, geom FROM cartobq.docs.madrid_bike_parkings',
+  'SELECT id, geom FROM `carto-public-resources.docs.madrid_bike_parkings`',
   'geom',
   -- Columns to enrich and aggregation function
   [('id', 'count')],
@@ -99,7 +99,7 @@ CALL `carto-un`.carto.ENRICH_GRID(
   -- Input query and name of the geometry column
   '''
   SELECT geom, lane_level 
-  FROM cartobq.docs.madrid_bike_all_infrastructure
+  FROM `carto-public-resources.docs.madrid_bike_all_infrastructure`
   ''',
   'geom',
   -- Columns to enrich and aggregation function

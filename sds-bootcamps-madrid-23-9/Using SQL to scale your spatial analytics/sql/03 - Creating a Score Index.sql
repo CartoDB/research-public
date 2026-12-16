@@ -12,7 +12,7 @@ AS (
   FROM cartobq.docs.madrid_h3_10
   LEFT JOIN cartobq.docs.madrid_bike_lane_level_h3 lanes
   USING (h3)
-  LEFT JOIN cartobq.docs.madrid_bike_parkings_h3 parkings
+  LEFT JOIN `carto-public-resources.docs.madrid_bike_parkings_h3` parkings
   USING (h3)
   LEFT JOIN cartobq.docs.madrid_bike_parkings_5min_h3 park_5
   USING (h3)
