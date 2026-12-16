@@ -25,7 +25,7 @@ AS
     FROM
       (
         SELECT *
-        FROM `cartobq.docs.CHI_boundary`
+        FROM `carto-public-resources.docs.CHI_boundary`
         WHERE geom IS NOT NULL
       ) s
   )

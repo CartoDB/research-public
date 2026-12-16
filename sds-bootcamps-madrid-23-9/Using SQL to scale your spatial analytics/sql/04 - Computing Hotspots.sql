@@ -34,7 +34,7 @@ AS (
           3, 'gaussian'
         ) AS getis_ord
       FROM
-        cartobq.docs.madrid_bike_index_h3
+        carto-public-resources.docs.madrid_bike_index_h3
     )) AS getis_ord
 );
 
