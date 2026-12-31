@@ -57,14 +57,14 @@ These resources explain what PlacePulse is and how to use it in CARTO Workflows:
 
 ## Input data
 
-All the input tables are in the public, read-only Google BigQuery dataset `cartobq.docs`. Every user can read these tables from the BigQuery console or from a CARTO connection, so you do not need to upload any data. If you do not have a BigQuery connection in CARTO, use the [CARTO Data Warehouse](https://docs.carto.com/carto-user-manual/connections/carto-data-warehouse) connection. Every CARTO trial account includes this connection.
+The input tables marked as public below are in the read-only Google BigQuery dataset `carto-public-resources.docs`. Every user can read them from the BigQuery console or from a CARTO connection. The other tables are no longer publicly available: to run the workflows, replace them with your own data. If you do not have a BigQuery connection in CARTO, use the [CARTO Data Warehouse](https://docs.carto.com/carto-user-manual/connections/carto-data-warehouse) connection. Every CARTO trial account includes this connection.
 
 | Table | Description |
 |---|---|
-| `carto-public-resources.docs.placepulse_embeddings_la` | PlacePulse embeddings for the area of interest |
-| `cartobq.docs.erewhon_la_stores` | The 13 Erewhon stores in Los Angeles (points) |
-| `cartobq.docs.erewhon_visits_by_h3z7_la` | Visits from each origin H3 cell (resolution 7) to each store, from Advan |
-| `carto-public-resources.docs.erewhon_new_stores` | The two candidate store locations (Costa Mesa and Thousand Oaks) |
+| `carto-public-resources.docs.placepulse_embeddings_la` (public) | PlacePulse embeddings for the area of interest |
+| `erewhon_la_stores` (not public) | The 13 Erewhon stores in Los Angeles (points) |
+| `erewhon_visits_by_h3z7_la` (not public) | Visits from each origin H3 cell (resolution 7) to each store, from Advan |
+| `carto-public-resources.docs.erewhon_new_stores` (public) | The two candidate store locations (Costa Mesa and Thousand Oaks) |
 
 
 ## The `materials` folder
