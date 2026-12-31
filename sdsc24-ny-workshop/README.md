@@ -23,5 +23,8 @@ This repository contains the material for the workshop *Unlocking Smarter Proper
 
 ## Notes on the code and workflows
 
-All the code uses the Google BigQuery project `cartobq.sdsc24_ny_workshops` to store the output tables. Since this is a public project, every table mentioned in the code is accesible for any user using the BigQuery console. On the other hand, it is read-only, so every time the code attempts to write a table in it, will fail. Please edit the code with a project and dataset that you are allowed to write to. All of those tables do exist, so you can explore the output of each query without the need of actually running it.
+> [!WARNING]
+> The `cartobq.sdsc24_ny_workshops` tables used in the SQL files are no longer publicly available. The code is kept as reference: to run it, create the tables in your own project and dataset.
+
+The code writes its output tables to that dataset, so edit it with a project and dataset that you are allowed to write to.
 

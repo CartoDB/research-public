@@ -23,7 +23,10 @@ This repository contains the material for the workshop *Unlocking Smarter Proper
 
 ## Notes on the code and workflows
 
-All the output tables have been stored in a read-only Google BigQuery project named `cartobq.sdsc24_ny_workshops`. Since this is a public project, every table mentioned in the code is accesible for any user using the BigQuery console, so you can explore the output of each query without the need of actually running it. If you want to store your output tables once you've run the workflow, you will need to specify an appropriate destination in the [`Save as Table`](https://docs.carto.com/carto-user-manual/workflows/components/input-output#save-as-table) component, otherwise remove it.
+> [!WARNING]
+> The `cartobq.sdsc24_ny_workshops` tables used in the SQL files are no longer publicly available. The code is kept as reference: to run it, create the tables in your own project and dataset.
+
+If you want to store your output tables once you've run the workflow, you will need to specify an appropriate destination in the [`Save as Table`](https://docs.carto.com/carto-user-manual/workflows/components/input-output#save-as-table) component, otherwise remove it.
 
 > [!NOTE]
 > To reproduce any of the workflows, go to the [`sql`](/geopython25-workshop/sql) folder, download the corresponding SQL script and [import it into your organization](https://docs.carto.com/carto-user-manual/workflows/sharing-workflows#import-a-workflow-from-a-sql-file).
